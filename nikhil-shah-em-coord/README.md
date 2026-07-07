@@ -329,21 +329,6 @@ Through this project, I gained deep understanding of:
 
 ---
 
-## Demo
-
-### Screenshots
-*(Note: Include screenshots of your running application here)*
-
-1. **Upload Interface**: Code file upload and processing
-2. **Chat Interface**: Natural language queries
-3. **Analysis Example**: Code explanation with sources
-4. **Review Example**: Code review suggestions
-5. **Debug Example**: Error resolution
-
-### Video Demo
-*(Recommended: Record a 2-3 minute demo video showing key features)*
-
----
 
 ## Acknowledgments
 
